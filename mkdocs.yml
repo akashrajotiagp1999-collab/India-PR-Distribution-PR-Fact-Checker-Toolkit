@@ -1,0 +1,14 @@
+site_name: India PR Distribution — Free PR Toolkit
+site_description: Practical press release, media outreach, and PR planning resources for India
+site_author: India PR Distribution
+
+theme:
+  name: readthedocs
+
+nav:
+  - Home: index.md
+  - Free Downloads: downloads/index.md
+  - Writing a Press Release: guides/write-a-press-release.md
+  - Submission Checklist: guides/submission-checklist.md
+  - Pitching Journalists: guides/journalist-outreach.md
+  - Measuring PR Results: guides/measure-results.md
